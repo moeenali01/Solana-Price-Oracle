@@ -74,7 +74,7 @@ pricefeed/
 ### 1. Clone the Repository
 
 ```bash
-cd "/Users/moeen/Desktop/Solana Contracts/Price Oracles/pricefeed"
+cd "Solana Contracts/Price Oracles/pricefeed"
 ```
 
 ### 2. Install Dependencies
@@ -298,6 +298,8 @@ curl -X POST http://localhost:3000/update-oracle
   "timestamp": "2025-12-10T12:34:56.789Z"
 }
 ```
+**Note**: Price is stored as an integer (multiply by 100). Example: `9392500` = $93,925.00
+
 
 
 #### 2. Get Oracle Status
